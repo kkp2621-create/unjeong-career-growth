@@ -1,5 +1,13 @@
 [
   {
+    "category": "programs-2",
+    "board": "부모교육",
+    "id": "yeeun-kindergarten-transition-talk",
+    "title": "예은유치원에서 나눈 유·초 이음교육 이야기",
+    "published": "",
+    "order": 3
+  },
+  {
     "category": "stories-2",
     "board": "강의 활동",
     "id": "career-lectures-paju-seoul",
@@ -167,13 +175,6 @@
     "board": "멘토교육",
     "id": "intro",
     "title": "멘토교육 안내",
-    "published": ""
-  },
-  {
-    "category": "programs-2",
-    "board": "부모교육",
-    "id": "parent-education-20240203",
-    "title": "초등맘 멘토교실 · 12주 부모교육",
     "published": ""
   },
   {
