@@ -4,7 +4,9 @@
 
 ## 게시글 등록
 
-해당 카테고리 HTML의 `data-category-board` 컨테이너 안에 다음과 같은 섹션을 마지막에 추가합니다.
+신규 글의 제목(HTML h2), 사진, 본문을 검토한 HTML 조각으로 준비합니다. `node scripts/register-board-post.mjs <카테고리> <게시글-ID> <본문.html>`를 실행하면 한국 시간 기준으로 발행일을 붙여 게시글과 메인 목록을 함께 갱신합니다. 예를 들어 카테고리는 `counseling-3` 또는 `still-active`입니다.
+
+HTML을 직접 편집하는 경우 해당 카테고리 HTML의 `data-category-board` 컨테이너 안에 다음과 같은 섹션을 마지막에 추가합니다.
 
 ```html
 <section class="board-post" data-post-id="unique-post-slug" data-published="2026-12-04">
