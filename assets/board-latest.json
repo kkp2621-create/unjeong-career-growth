@@ -1,5 +1,13 @@
 [
   {
+    "category": "stories-2",
+    "board": "강의 활동",
+    "id": "career-lectures-paju-seoul",
+    "title": "파주에서 서울까지, 진로 강의에서 만난 학생들",
+    "published": "",
+    "order": 2
+  },
+  {
     "category": "counseling-3",
     "board": "청소년 심리상담",
     "id": "roots-of-self-esteem",
@@ -208,13 +216,6 @@
     "board": "공지사항",
     "id": "intro",
     "title": "공지사항 안내",
-    "published": ""
-  },
-  {
-    "category": "stories-2",
-    "board": "강의 활동",
-    "id": "parent-education-20240203",
-    "title": "2024년 2월 3일 · 사춘기를 앞둔 자녀의 마음 알기",
     "published": ""
   },
   {
