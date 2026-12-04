@@ -1,3 +1,4 @@
 board-worker/wrangler.local.jsonc
 board-worker/.wrangler/
 board-worker/.dev.vars*
+/.wrangler/

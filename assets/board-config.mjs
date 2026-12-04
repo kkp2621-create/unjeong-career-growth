@@ -1,2 +1,1 @@
-// Set to the deployed HTTPS Worker URL when using a separate API origin.
-export const apiBase = '';
+export const apiBase = 'https://ujcc2017-board.unjeong-career-growth.workers.dev';
