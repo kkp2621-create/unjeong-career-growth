@@ -1,5 +1,14 @@
 [
   {
+    "category": "about-5",
+    "board": "교육 철학",
+    "id": "remembering-exams-and-learning",
+    "title": "11월 19일 수능을 생각하며, 배움의 뿌리를 돌아보다",
+    "url": "post-about-5-remembering-exams-and-learning.html",
+    "published": "",
+    "order": 9
+  },
+  {
     "category": "still-active",
     "board": "아직 현역이다",
     "id": "farewell-autumn-ritual",
@@ -65,14 +74,6 @@
     "id": "intro",
     "title": "연구원 연혁 안내",
     "url": "about-4.html?post=intro#board",
-    "published": ""
-  },
-  {
-    "category": "about-5",
-    "board": "교육 철학",
-    "id": "post-0069857934ef81",
-    "title": "작은 씨앗에 담긴 무한한 가능성",
-    "url": "post-about-5-post-0069857934ef81.html",
     "published": ""
   },
   {
