@@ -1,5 +1,13 @@
 [
   {
+    "category": "counseling-3",
+    "board": "청소년 심리상담",
+    "id": "roots-of-self-esteem",
+    "title": "자존감의 근원은 어디인가?",
+    "published": "",
+    "order": 1
+  },
+  {
     "category": "still-active",
     "board": "아직 현역이다",
     "id": "staying-in-school",
@@ -67,13 +75,6 @@
     "board": "아동 심리상담",
     "id": "intro",
     "title": "아동 심리상담 안내",
-    "published": ""
-  },
-  {
-    "category": "counseling-3",
-    "board": "청소년 심리상담",
-    "id": "post-31adebb714fa3a",
-    "title": "청소년의 실수보다 성장 가능성을 바라봅니다",
     "published": ""
   },
   {

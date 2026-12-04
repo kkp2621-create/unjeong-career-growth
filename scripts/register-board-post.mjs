@@ -3,9 +3,10 @@ import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { categories, postIdPattern } from '../assets/board-shared.mjs';
 
-const [category, id, snippetPath] = process.argv.slice(2);
-if (!categories.includes(category) || !postIdPattern.test(id || '') || !snippetPath) {
-  console.error('Usage: node scripts/register-board-post.mjs <category> <post-id> <content.html>');
+const [category, id, snippetPath, option] = process.argv.slice(2);
+const undated = option === '--undated';
+if (!categories.includes(category) || !postIdPattern.test(id || '') || !snippetPath || (option && !undated)) {
+  console.error('Usage: node scripts/register-board-post.mjs <category> <post-id> <content.html> [--undated]');
   process.exit(1);
 }
 
@@ -21,7 +22,10 @@ const date = new Intl.DateTimeFormat('en-CA', {
 }).format(new Date());
 const marker = category === 'still-active' ? '</div></div></main>' : '</div></article>';
 if (!original.includes(marker) || !original.includes('data-category-board')) throw new Error('Could not find the end of the board.');
-const post = `<section class="board-post" data-post-id="${id}" data-published="${date}">${snippet}</section>`;
+const catalog = JSON.parse(readFileSync(new URL('../assets/board-latest.json', import.meta.url), 'utf8'));
+const order = Math.max(0, ...catalog.map(entry => entry.order || 0)) + 1;
+const published = undated ? '' : ` data-published="${date}"`;
+const post = `<section class="board-post" data-post-id="${id}" data-order="${order}"${published}>${snippet}</section>`;
 const end = original.indexOf(marker, original.indexOf('data-category-board'));
 if (end < 0) throw new Error('Could not find the board insertion point.');
 writeFileSync(file, original.slice(0, end) + post + original.slice(end));

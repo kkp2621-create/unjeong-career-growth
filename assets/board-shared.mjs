@@ -5,5 +5,5 @@ export const categories = Object.entries({ about: 7, counseling: 8, career: 6, p
 export const postIdPattern = /^[a-z0-9][a-z0-9-]{0,79}$/;
 
 export function orderedPosts(posts) {
-  return [...posts].reverse().sort((a, b) => (b.dataset.published || '').localeCompare(a.dataset.published || ''));
+  return [...posts].reverse().sort((a, b) => Number(b.dataset.order || 0) - Number(a.dataset.order || 0) || (b.dataset.published || '').localeCompare(a.dataset.published || ''));
 }
