@@ -1,5 +1,14 @@
 [
   {
+    "category": "still-active",
+    "board": "아직 현역이다",
+    "id": "after-the-marathon",
+    "title": "마라톤을 달리듯, 이제는 꿈을 향해",
+    "url": "post-still-active-after-the-marathon.html",
+    "published": "",
+    "order": 7
+  },
+  {
     "category": "counseling-3",
     "board": "청소년 심리상담",
     "id": "young-people-poetry-and-prayer",
@@ -7,15 +16,6 @@
     "url": "post-counseling-3-young-people-poetry-and-prayer.html",
     "published": "",
     "order": 6
-  },
-  {
-    "category": "still-active",
-    "board": "아직 현역이다",
-    "id": "the-joy-of-having-work",
-    "title": "일이 있음에, 즐거운 비명",
-    "url": "post-still-active-the-joy-of-having-work.html",
-    "published": "",
-    "order": 4
   },
   {
     "category": "programs-2",
