@@ -1,5 +1,13 @@
 [
   {
+    "category": "still-active",
+    "board": "아직 현역이다",
+    "id": "the-joy-of-having-work",
+    "title": "일이 있음에, 즐거운 비명",
+    "published": "",
+    "order": 4
+  },
+  {
     "category": "programs-2",
     "board": "부모교육",
     "id": "yeeun-kindergarten-transition-talk",
@@ -22,13 +30,6 @@
     "title": "자존감의 근원은 어디인가?",
     "published": "",
     "order": 1
-  },
-  {
-    "category": "still-active",
-    "board": "아직 현역이다",
-    "id": "staying-in-school",
-    "title": "학교를 떠나기 전에 나눈 약속",
-    "published": "2026-12-04"
   },
   {
     "category": "about-1",
