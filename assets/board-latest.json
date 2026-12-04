@@ -4,6 +4,7 @@
     "board": "청소년 심리상담",
     "id": "youth-coaching-finding-yourself",
     "title": "자신을 찾아가는 청소년, 우리의 희망입니다",
+    "url": "post-counseling-3-youth-coaching-finding-yourself.html",
     "published": "",
     "order": 5
   },
@@ -12,6 +13,7 @@
     "board": "아직 현역이다",
     "id": "the-joy-of-having-work",
     "title": "일이 있음에, 즐거운 비명",
+    "url": "post-still-active-the-joy-of-having-work.html",
     "published": "",
     "order": 4
   },
@@ -20,6 +22,7 @@
     "board": "부모교육",
     "id": "yeeun-kindergarten-transition-talk",
     "title": "예은유치원에서 나눈 유·초 이음교육 이야기",
+    "url": "post-programs-2-yeeun-kindergarten-transition-talk.html",
     "published": "",
     "order": 3
   },
@@ -28,6 +31,7 @@
     "board": "강의 활동",
     "id": "career-lectures-paju-seoul",
     "title": "파주에서 서울까지, 진로 강의에서 만난 학생들",
+    "url": "post-stories-2-career-lectures-paju-seoul.html",
     "published": "",
     "order": 2
   },
@@ -36,6 +40,7 @@
     "board": "원장 인사말",
     "id": "intro",
     "title": "원장 인사말 안내",
+    "url": "about-1.html?post=intro#board",
     "published": ""
   },
   {
@@ -43,6 +48,7 @@
     "board": "설립 목적",
     "id": "intro",
     "title": "설립 목적 안내",
+    "url": "about-2.html?post=intro#board",
     "published": ""
   },
   {
@@ -50,6 +56,7 @@
     "board": "원장 프로필",
     "id": "intro",
     "title": "원장 프로필 안내",
+    "url": "about-3.html?post=intro#board",
     "published": ""
   },
   {
@@ -57,6 +64,7 @@
     "board": "연구원 연혁",
     "id": "intro",
     "title": "연구원 연혁 안내",
+    "url": "about-4.html?post=intro#board",
     "published": ""
   },
   {
@@ -64,6 +72,7 @@
     "board": "교육 철학",
     "id": "post-0069857934ef81",
     "title": "작은 씨앗에 담긴 무한한 가능성",
+    "url": "post-about-5-post-0069857934ef81.html",
     "published": ""
   },
   {
@@ -71,6 +80,7 @@
     "board": "시설 안내",
     "id": "post-67782f73252778",
     "title": "발도르프교육과 특별교육을 위한 자료준비실",
+    "url": "post-about-6-post-67782f73252778.html",
     "published": ""
   },
   {
@@ -78,6 +88,7 @@
     "board": "오시는 길",
     "id": "intro",
     "title": "오시는 길 안내",
+    "url": "about-7.html?post=intro#board",
     "published": ""
   },
   {
@@ -85,6 +96,7 @@
     "board": "심리상담 안내",
     "id": "intro",
     "title": "심리상담 안내 안내",
+    "url": "counseling-1.html?post=intro#board",
     "published": ""
   },
   {
@@ -92,6 +104,7 @@
     "board": "아동 심리상담",
     "id": "intro",
     "title": "아동 심리상담 안내",
+    "url": "counseling-2.html?post=intro#board",
     "published": ""
   },
   {
@@ -99,6 +112,7 @@
     "board": "청년 심리상담",
     "id": "intro",
     "title": "청년 심리상담 안내",
+    "url": "counseling-4.html?post=intro#board",
     "published": ""
   },
   {
@@ -106,6 +120,7 @@
     "board": "성인 심리상담",
     "id": "post-8cc11e9d9bc88c",
     "title": "나의 열등감은?",
+    "url": "post-counseling-5-post-8cc11e9d9bc88c.html",
     "published": ""
   },
   {
@@ -113,6 +128,7 @@
     "board": "부부·가족 상담",
     "id": "intro",
     "title": "부부·가족 상담 안내",
+    "url": "counseling-6.html?post=intro#board",
     "published": ""
   },
   {
@@ -120,6 +136,7 @@
     "board": "심리검사",
     "id": "intro",
     "title": "심리검사 안내",
+    "url": "counseling-7.html?post=intro#board",
     "published": ""
   },
   {
@@ -127,6 +144,7 @@
     "board": "상담 절차",
     "id": "intro",
     "title": "상담 절차 안내",
+    "url": "counseling-8.html?post=intro#board",
     "published": ""
   },
   {
@@ -134,6 +152,7 @@
     "board": "진로코칭 안내",
     "id": "intro",
     "title": "진로코칭 안내 안내",
+    "url": "career-1.html?post=intro#board",
     "published": ""
   },
   {
@@ -141,6 +160,7 @@
     "board": "진로탐색",
     "id": "post-005d3be8087181",
     "title": "나의 희망 나무",
+    "url": "post-career-2-post-005d3be8087181.html",
     "published": ""
   },
   {
@@ -148,6 +168,7 @@
     "board": "진로설계",
     "id": "intro",
     "title": "진로설계 안내",
+    "url": "career-3.html?post=intro#board",
     "published": ""
   },
   {
@@ -155,6 +176,7 @@
     "board": "진로상담 및 코칭",
     "id": "intro",
     "title": "진로상담 및 코칭 안내",
+    "url": "career-4.html?post=intro#board",
     "published": ""
   },
   {
@@ -162,6 +184,7 @@
     "board": "학습코칭",
     "id": "intro",
     "title": "학습코칭 안내",
+    "url": "career-5.html?post=intro#board",
     "published": ""
   },
   {
@@ -169,6 +192,7 @@
     "board": "청소년 멘토링",
     "id": "post-c7a92144ba5c26",
     "title": "고등학생의 진로 발견과 직업체험",
+    "url": "post-career-6-post-c7a92144ba5c26.html",
     "published": ""
   },
   {
@@ -176,6 +200,7 @@
     "board": "멘토교육",
     "id": "intro",
     "title": "멘토교육 안내",
+    "url": "programs-1.html?post=intro#board",
     "published": ""
   },
   {
@@ -183,6 +208,7 @@
     "board": "강사연수",
     "id": "intro",
     "title": "강사연수 안내",
+    "url": "programs-3.html?post=intro#board",
     "published": ""
   },
   {
@@ -190,6 +216,7 @@
     "board": "발도르프교육",
     "id": "post-017c82ffca6e2b",
     "title": "발도르프교육을 위한 교구와 수공예 재료",
+    "url": "post-programs-4-post-017c82ffca6e2b.html",
     "published": ""
   },
   {
@@ -197,6 +224,7 @@
     "board": "하브루타 독서교육",
     "id": "intro",
     "title": "하브루타 독서교육 안내",
+    "url": "programs-5.html?post=intro#board",
     "published": ""
   },
   {
@@ -204,6 +232,7 @@
     "board": "교사 수업 컨설팅",
     "id": "intro",
     "title": "교사 수업 컨설팅 안내",
+    "url": "programs-6.html?post=intro#board",
     "published": ""
   },
   {
@@ -211,6 +240,7 @@
     "board": "기관·단체 교육",
     "id": "intro",
     "title": "기관·단체 교육 안내",
+    "url": "programs-7.html?post=intro#board",
     "published": ""
   },
   {
@@ -218,6 +248,7 @@
     "board": "공지사항",
     "id": "intro",
     "title": "공지사항 안내",
+    "url": "stories-1.html?post=intro#board",
     "published": ""
   },
   {
@@ -225,6 +256,7 @@
     "board": "교육 프로그램",
     "id": "post-cd48fd86220316",
     "title": "희망 나무 만들기 활동",
+    "url": "post-stories-3-post-cd48fd86220316.html",
     "published": ""
   },
   {
@@ -232,6 +264,7 @@
     "board": "활동 갤러리",
     "id": "post-80390493ae135e",
     "title": "청소년 희망 나무 작품 및 교육 현장",
+    "url": "post-stories-4-post-80390493ae135e.html",
     "published": ""
   },
   {
@@ -239,6 +272,7 @@
     "board": "언론보도",
     "id": "intro",
     "title": "언론보도 안내",
+    "url": "stories-5.html?post=intro#board",
     "published": ""
   },
   {
@@ -246,6 +280,7 @@
     "board": "교육 후기",
     "id": "post-f596830068cd64",
     "title": "봉일천고 학생들의 직업체험 참여 소감",
+    "url": "post-stories-6-post-f596830068cd64.html",
     "published": ""
   },
   {
@@ -253,6 +288,7 @@
     "board": "원장 저서",
     "id": "intro",
     "title": "원장 저서 안내",
+    "url": "stories-7.html?post=intro#board",
     "published": ""
   },
   {
@@ -260,6 +296,7 @@
     "board": "상담 신청",
     "id": "intro",
     "title": "상담 신청 안내",
+    "url": "contact-1.html?post=intro#board",
     "published": ""
   },
   {
@@ -267,6 +304,7 @@
     "board": "교육 신청",
     "id": "intro",
     "title": "교육 신청 안내",
+    "url": "contact-2.html?post=intro#board",
     "published": ""
   },
   {
@@ -274,6 +312,7 @@
     "board": "기관 출강 문의",
     "id": "intro",
     "title": "기관 출강 문의 안내",
+    "url": "contact-3.html?post=intro#board",
     "published": ""
   },
   {
@@ -281,6 +320,7 @@
     "board": "자주 묻는 질문",
     "id": "intro",
     "title": "자주 묻는 질문 안내",
+    "url": "contact-4.html?post=intro#board",
     "published": ""
   },
   {
@@ -288,6 +328,7 @@
     "board": "온라인 문의",
     "id": "intro",
     "title": "온라인 문의 안내",
+    "url": "contact-5.html?post=intro#board",
     "published": ""
   },
   {
@@ -295,6 +336,7 @@
     "board": "전화 및 이메일 안내",
     "id": "intro",
     "title": "전화 및 이메일 안내 안내",
+    "url": "contact-6.html?post=intro#board",
     "published": ""
   }
 ]

@@ -145,43 +145,12 @@ function mountBoard(board, category) {
   posts.forEach((post, position) => { post.hidden = position !== index; });
   const active = posts[index];
   active.append(reactions(category, active.dataset.postId));
-  if (posts.length > 1) {
-    const nav = element('nav', '', 'board-pages');
-    nav.setAttribute('aria-label', '게시글 페이지');
-    posts.forEach((post, position) => {
-      const number = position + 1;
-      const link = element('a', String(number));
-      link.href = `?post=${post.dataset.postId}#board`;
-      link.setAttribute('aria-label', `${number}번 게시글 · ${post.querySelector('h2,h3')?.textContent || '카테고리 안내'}`);
-      if (position === index) link.setAttribute('aria-current', 'page');
-      nav.append(link);
-    });
-    board.append(nav);
+  for (const link of board.querySelectorAll('[data-link-post]')) {
+    if (link.dataset.linkPost === active.dataset.postId) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
   }
 }
 
-async function mountHome(home) {
-  const cards = home.querySelector('.new-grid');
-  try {
-    const response = await fetch('assets/board-latest.json');
-    if (!response.ok) throw new Error();
-    const entries = await response.json();
-    const fragment = document.createDocumentFragment();
-    for (const entry of entries) {
-      if (!categories.includes(entry.category) || !/^[a-z0-9-]+$/.test(entry.id)) continue;
-      const link = element('a', '', 'new-card');
-      link.href = `${entry.category}.html?post=${entry.id}#board`;
-      link.append(element('p', entry.board), element('h3', entry.title));
-      fragment.append(link);
-    }
-    cards.replaceChildren(fragment);
-  } catch {
-    cards.textContent = '최신 게시글을 불러오지 못했습니다.';
-  }
-}
-
-const category = location.pathname.split('/').pop().replace(/\.html$/, '');
 const board = document.querySelector('[data-category-board]');
-const home = document.querySelector('[data-board-home]');
+const category = board?.dataset.boardCategory || location.pathname.split('/').pop().replace(/.html$/, '');
 if (board && categories.includes(category)) mountBoard(board, category);
-if (home) mountHome(home);

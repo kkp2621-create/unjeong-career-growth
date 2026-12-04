@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ujcc2017.com/sitemap.xml
