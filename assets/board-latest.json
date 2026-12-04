@@ -1,5 +1,14 @@
 [
   {
+    "category": "still-active",
+    "board": "아직 현역이다",
+    "id": "lee-myeong-ja-retrospective",
+    "title": "대전에서 이어지는 고 이명자 화가 회고전",
+    "url": "post-still-active-lee-myeong-ja-retrospective.html",
+    "published": "",
+    "order": 11
+  },
+  {
     "category": "counseling-3",
     "board": "청소년 심리상담",
     "id": "hope-and-recovery",
@@ -16,15 +25,6 @@
     "url": "post-about-5-remembering-exams-and-learning.html",
     "published": "",
     "order": 9
-  },
-  {
-    "category": "still-active",
-    "board": "아직 현역이다",
-    "id": "farewell-autumn-ritual",
-    "title": "가을과 작별 리추얼",
-    "url": "post-still-active-farewell-autumn-ritual.html",
-    "published": "",
-    "order": 8
   },
   {
     "category": "programs-2",
