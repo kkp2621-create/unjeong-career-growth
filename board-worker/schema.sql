@@ -10,7 +10,7 @@ CREATE TABLE IF NOT EXISTS comments (
   category TEXT NOT NULL,
   post TEXT NOT NULL,
   body TEXT NOT NULL,
-  status TEXT NOT NULL DEFAULT 'pending' CHECK (status IN ('pending', 'approved')),
+  status TEXT NOT NULL DEFAULT 'approved' CHECK (status IN ('pending', 'approved')),
   created_at INTEGER NOT NULL DEFAULT (unixepoch())
 );
 

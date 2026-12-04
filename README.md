@@ -31,4 +31,4 @@ Cloudflare 대시보드에서 Workers Free 계정인지 확인하고 이 홈페�
 4. `wrangler secret put BOARD_SECRET --config board-worker/wrangler.local.jsonc` 및 `wrangler secret put ADMIN_TOKEN --config board-worker/wrangler.local.jsonc`로 각기 다른 무작위 비밀값을 설정합니다. 관리자 키는 비밀번호 관리자에 저장합니다.
 5. 배포된 HTTPS Worker URL을 `assets/board-config.mjs`의 `apiBase`에 지정해 게시합니다. 게시판 API를 같은 도메인에서 라우팅할 때는 빈 값으로 둡니다.
 
-`/board-admin.html`에서 보류 댓글을 확인하고 공개하거나 삭제할 수 있습니다. 공개된 댓글도 삭제할 수 있습니다. 승인 전에는 작성자에게 접수만 표시되며 공개 목록 및 숫자에는 포함되지 않습니다. 좋아요는 브라우저의 익명 방문자 ID 기준으로 글마다 한 번 집계됩니다. 공용 네트워크의 과도한 요청은 일시 제한합니다. 제한에는 원본 IP 대신 짧은 시간 창에 종속된 키 기반 해시를 저장합니다.
+`/board-admin.html`에서 공개 댓글을 조회하고 필요할 때 삭제할 수 있습니다. 방문자 댓글은 링크, 광고 문구, 욕설, 전화번호 등 개인 식별 정보의 자동 필터를 통과하면 즉시 공개됩니다. 좋아요는 브라우저의 익명 방문자 ID 기준으로 글마다 한 번 집계됩니다. 공용 네트워크의 과도한 요청은 일시 제한합니다. 제한에는 원본 IP 대신 짧은 시간 창에 종속된 키 기반 해시를 저장합니다.

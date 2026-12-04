@@ -28,7 +28,7 @@ async function readBoard(env, category, post, visitor, offset) {
     bind('SELECT COUNT(*) AS total FROM likes WHERE category = ? AND post = ?'),
     env.DB.prepare('SELECT 1 AS found FROM likes WHERE category = ? AND post = ? AND visitor = ?').bind(category, post, liked),
     bind("SELECT COUNT(*) AS total FROM comments WHERE category = ? AND post = ? AND status = 'approved'"),
-    env.DB.prepare("SELECT body FROM comments WHERE category = ? AND post = ? AND status = 'approved' ORDER BY id ASC LIMIT ? OFFSET ?").bind(category, post, PAGE_SIZE, offset)
+    env.DB.prepare("SELECT body FROM comments WHERE category = ? AND post = ? AND status = 'approved' ORDER BY id DESC LIMIT ? OFFSET ?").bind(category, post, PAGE_SIZE, offset)
   ]);
   return { likes: count.results[0].total, liked: Boolean(own.results.length), commentCount: commentCount.results[0].total, comments: comments.results };
 }
@@ -36,8 +36,15 @@ async function readBoard(env, category, post, visitor, offset) {
 function commentBody(value) {
   if (typeof value !== 'string' || value.length > 500) return '';
   const body = value.trim();
-  const normalized = body.normalize('NFKC').replace(/[\u200b-\u200f\u202a-\u202e\u2060-\u206f]/g, '');
-  if (normalized.length < 2 || /https?:|www\.|@|\b\d{2,4}[\s.-]?\d{3,4}[\s.-]?\d{4}\b|(.)\1{8,}/iu.test(normalized)) return '';
+  const normalized = body.normalize('NFKC')
+    .replace(/[\u200b-\u200f\u202a-\u202e\u2060-\u206f]/g, '').toLowerCase();
+  const compact = normalized.replace(/[\s\p{P}\p{S}]/gu, '');
+  const links = /(?:https?|ftp)\s*[:：]|www\s*\.|[\w-]+\s*\.\s*(?:com|net|org|kr|io|co|me|link|xyz|shop|info|ai|dev|app)\b|[\w.+-]+\s*@\s*[\w.-]+/iu;
+  const personal = /(?:\d[\s.()-]*){8,}|(?:이름|성명|실명|주소|계좌번호|주민등록번호|전화번호|휴대전화|연락처)\s*[:：]\s*\S|(?:[가-힣]{2,}\s*(?:초등학교|중학교|고등학교))\s*(?:\d\s*학년|[가-힣]{2,4}\s*(?:학생|군|양))/u;
+  const abusive = /씨발|시발놈|시발년|ㅅㅂ|ᄉᄇ|병신|ㅂㅅ|ᄇᄉ|개새끼|좆|존나|지랄|꺼져|죽어버려|느금마|fuck|bitch|asshole/i;
+  const advertising = /무료체험신청|수익보장|광고문의|투자추천|텔레그램문의|카톡문의|오픈채팅문의|대출상담|카지노|토토사이트/u;
+  if (compact.length < 2 || links.test(normalized) || personal.test(normalized) ||
+      abusive.test(compact) || advertising.test(compact) || /(.)\1{8,}/u.test(normalized)) return '';
   return body;
 }
 
@@ -91,17 +98,15 @@ export default {
             await signature(env.BOARD_SECRET, token) !== await signature(env.BOARD_SECRET, `Bearer ${env.ADMIN_TOKEN}`)) return send({ message: '관리자 인증이 필요합니다.' }, 401);
         if (!(await allowed(request, env, 'admin'))) return send({ message: '잠시 후 다시 시도해 주세요.' }, 429);
         if (request.method === 'GET') {
-          const state = url.searchParams.get('status') === 'approved' ? 'approved' : 'pending';
           const before = Number(url.searchParams.get('before')) || Number.MAX_SAFE_INTEGER;
-          const rows = await env.DB.prepare('SELECT id, category, post, body FROM comments WHERE status = ? AND id < ? ORDER BY id DESC LIMIT 30').bind(state, before).all();
+          const rows = await env.DB.prepare("SELECT id, category, post, body FROM comments WHERE status = 'approved' AND id < ? ORDER BY id DESC LIMIT 30").bind(before).all();
           return send({ comments: rows.results });
         }
         if (request.method === 'POST') {
           const data = await jsonBody(request);
           if (!Number.isSafeInteger(data?.id) || data.id < 1) return send({ message: '댓글 번호를 확인해 주세요.' }, 400);
-          if (data.action === 'delete') await env.DB.prepare('DELETE FROM comments WHERE id = ?').bind(data.id).run();
-          else if (data.action === 'approve') await env.DB.prepare("UPDATE comments SET status = 'approved' WHERE id = ?").bind(data.id).run();
-          else return send({ message: '지원되지 않는 작업입니다.' }, 400);
+          if (data.action !== 'delete') return send({ message: '지원되지 않는 작업입니다.' }, 400);
+          await env.DB.prepare("DELETE FROM comments WHERE id = ? AND status = 'approved'").bind(data.id).run();
           return send({ ok: true });
         }
         return send({ message: '지원되지 않는 요청입니다.' }, 405);
@@ -125,9 +130,9 @@ export default {
         return send(await readBoard(env, category, post, data.visitor, 0));
       }
       const body = commentBody(data.body);
-      if (!body || data.trap !== '' || !Number.isFinite(data.elapsed) || data.elapsed < 1500) return send({ message: '댓글은 두 글자 이상 입력해 주세요. 링크, 연락처, 반복 문자는 등록할 수 없습니다.' }, 400);
-      await env.DB.prepare('INSERT INTO comments (category, post, body) VALUES (?, ?, ?)').bind(category, post, body).run();
-      return send({ pending: true }, 201);
+      if (!body || data.trap !== '' || !Number.isFinite(data.elapsed) || data.elapsed < 1500) return send({ message: '댓글을 등록할 수 없습니다. 광고성 링크, 욕설, 개인정보, 반복 문자를 확인해 주세요.' }, 400);
+      await env.DB.prepare("INSERT INTO comments (category, post, body, status) VALUES (?, ?, ?, 'approved')").bind(category, post, body).run();
+      return send(await readBoard(env, category, post, data.visitor, 0), 201);
     } catch {
       return send({ message: '게시판에 연결할 수 없습니다. 잠시 후 다시 시도해 주세요.' }, 503);
     }

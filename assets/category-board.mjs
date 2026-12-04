@@ -50,7 +50,7 @@ function reactions(category, post) {
   field.rows = 4;
   const label = element('label', '댓글 작성');
   label.htmlFor = field.id;
-  const guidance = element('small', '개인정보와 학생을 알아볼 수 있는 내용을 적지 마세요. 승인된 댓글은 익명으로 공개됩니다.');
+  const guidance = element('small', '댓글은 등록 즉시 익명으로 공개됩니다. 개인정보와 학생을 알아볼 수 있는 내용을 적지 마세요.');
   const trap = element('input', '', 'board-trap');
   trap.tabIndex = -1;
   trap.autocomplete = 'off';
@@ -62,6 +62,8 @@ function reactions(category, post) {
   more.hidden = true;
   let offset = 0;
   let liked = false;
+  let writing = false;
+  let readSequence = 0;
   let started = Date.now();
 
   function render(data, append = false) {
@@ -78,7 +80,8 @@ function reactions(category, post) {
   }
 
   function load(next = 0) {
-    return request(category, post, `?visitor=${encodeURIComponent(visitor)}&offset=${next}`).then(data => render(data, next > 0));
+    const sequence = ++readSequence;
+    return request(category, post, `?visitor=${encodeURIComponent(visitor)}&offset=${next}`).then(data => { if (sequence === readSequence && !writing) render(data, next > 0); });
   }
 
   function failure(error) {
@@ -88,7 +91,15 @@ function reactions(category, post) {
 
   like.disabled = submit.disabled = true;
   load().catch(failure);
+  const refresh = () => {
+    if (document.visibilityState === 'visible' && !writing && !more.disabled && offset <= 20) load().catch(() => {});
+  };
+  document.addEventListener('visibilitychange', refresh);
+  setInterval(refresh, 10000);
   like.addEventListener('click', async () => {
+    if (writing) return;
+    writing = true;
+    readSequence++;
     like.disabled = true;
     try {
       render(await request(category, post, '', { action: 'like', visitor }));
@@ -96,7 +107,7 @@ function reactions(category, post) {
     } catch (error) {
       failure(error);
       like.disabled = liked;
-    }
+    } finally { writing = false; }
   });
   more.addEventListener('click', async () => {
     more.disabled = true;
@@ -105,14 +116,17 @@ function reactions(category, post) {
   });
   form.addEventListener('submit', async event => {
     event.preventDefault();
+    if (writing) return;
+    writing = true;
+    readSequence++;
     submit.disabled = true;
     try {
-      await request(category, post, '', { action: 'comment', visitor, body: field.value, trap: trap.value, elapsed: Date.now() - started });
+      render(await request(category, post, '', { action: 'comment', visitor, body: field.value, trap: trap.value, elapsed: Date.now() - started }));
       form.reset();
       started = Date.now();
-      status.textContent = '댓글이 접수되었습니다. 관리자 승인 후 공개됩니다.';
+      status.textContent = '댓글을 등록했습니다.';
     } catch (error) { failure(error); }
-    finally { submit.disabled = false; }
+    finally { writing = false; submit.disabled = false; }
   });
   form.append(label, guidance, field, trap, submit);
   box.append(like, heading, list, more, form, status);

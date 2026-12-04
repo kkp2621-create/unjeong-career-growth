@@ -1,7 +1,7 @@
 import { apiBase } from './board-config.mjs';
+
 const form = document.querySelector('form');
 const key = document.querySelector('#token');
-const select = document.querySelector('#state');
 const status = document.querySelector('[role=status]');
 const list = document.querySelector('ol');
 const more = document.querySelector('#more');
@@ -26,34 +26,29 @@ async function load(append = false) {
     more.hidden = true;
   }
   try {
-    const state = select.value;
-    const result = await api(`?status=${state}${cursor ? '&before=' + cursor : ''}`);
-    if (select.value !== state) return;
+    const result = await api(cursor ? '?before=' + cursor : '');
     for (const comment of result.comments) {
       const item = document.createElement('li');
       const title = document.createElement('strong');
       title.textContent = `${comment.category} / ${comment.post} (#${comment.id})`;
       const body = document.createElement('p');
       body.textContent = comment.body;
-      item.append(title, body);
-      for (const [action, label] of state === 'pending' ? [['approve', '공개 승인'], ['delete', '삭제']] : [['delete', '삭제']]) {
-        const button = document.createElement('button');
-        button.type = 'button';
-        button.textContent = label;
-        button.addEventListener('click', async () => {
-          if (action === 'delete' && !confirm('이 댓글을 삭제할까요?')) return;
-          for (const control of item.querySelectorAll('button')) control.disabled = true;
-          try {
-            await api('', { id: comment.id, action });
-            item.remove();
-            status.textContent = action === 'approve' ? '댓글을 공개했습니다.' : '댓글을 삭제했습니다.';
-          } catch (error) {
-            status.textContent = error.message;
-            for (const control of item.querySelectorAll('button')) control.disabled = false;
-          }
-        });
-        item.append(button);
-      }
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = '삭제';
+      button.addEventListener('click', async () => {
+        if (!confirm('이 댓글을 삭제할까요?')) return;
+        button.disabled = true;
+        try {
+          await api('', { id: comment.id, action: 'delete' });
+          item.remove();
+          status.textContent = '댓글을 삭제했습니다.';
+        } catch (error) {
+          status.textContent = error.message;
+          button.disabled = false;
+        }
+      });
+      item.append(title, body, button);
       list.append(item);
       cursor = comment.id;
     }
@@ -65,7 +60,6 @@ async function load(append = false) {
 }
 
 form.addEventListener('submit', event => { event.preventDefault(); void load(); });
-select.addEventListener('change', () => { list.replaceChildren(); more.hidden = true; status.textContent = ''; });
 more.addEventListener('click', async () => {
   more.disabled = true;
   try { await load(true); } finally { more.disabled = false; }

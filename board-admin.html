@@ -4,18 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <title>댓글 검토 | 운정진로성장연구원</title>
+  <title>댓글 관리 | 운정진로성장연구원</title>
   <link rel="stylesheet" href="assets/category-board.css">
   <style>main{max-width:48rem;margin:2rem auto;padding:0 1rem;color:#193b32}label{display:block}input,select{font:inherit;max-width:100%}li{margin:1rem 0;overflow-wrap:anywhere}li button{margin-right:.5rem}li p{white-space:pre-wrap}</style>
   <script type="module" src="assets/board-admin.mjs"></script>
 </head>
 <body><main class="category-board">
-  <h1>댓글 검토</h1>
+  <h1>댓글 관리</h1>
   <form>
     <label for="token">관리자 키</label>
     <input type="password" id="token" required autocomplete="off">
-    <label for="state">댓글 상태</label>
-    <select id="state"><option value="pending">검토 대기</option><option value="approved">공개</option></select>
     <button type="submit">댓글 조회</button>
   </form>
   <p role="status"></p><ol></ol><button id="more" type="button" hidden>더 보기</button>
