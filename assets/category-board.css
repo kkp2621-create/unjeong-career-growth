@@ -1,0 +1,17 @@
+.category-board { min-width: 0; line-height: 1.9; overflow-wrap: anywhere; }
+.category-board [hidden] { display: none !important; }
+.category-board .board-post { background: #fff; border: 1px solid #c5dce7; border-radius: 12px; padding: clamp(14px, 4vw, 28px); scroll-margin-top: 8rem; }
+.category-board img, .category-board iframe { max-width: 100%; }
+.category-board img { height: auto; }
+.board-pages { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+.category-board button, .board-pages a { font: inherit; color: #193b32; background: #fff; border: 1px solid #879f94; border-radius: 6px; padding: .35rem .75rem; min-height: 44px; cursor: pointer; }
+.board-pages a[aria-current], .category-board button[aria-pressed="true"] { color: white; background: #345b48; }
+.category-board button:disabled { opacity: .6; cursor: default; }
+.board-reactions { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid #dbe4da; }
+.board-reactions form { display: grid; gap: .5rem; }
+.board-reactions textarea { width: 100%; font: inherit; padding: .5rem; border: 1px solid #879f94; border-radius: 6px; }
+.board-reactions button { justify-self: start; }
+.board-comments { padding-left: 1.25rem; }
+.board-comments li { white-space: pre-wrap; margin-bottom: .55rem; }
+.board-trap { position: absolute; left: -10000px; }
+.le-layout > article:has(> .category-board) { min-width: 0; }

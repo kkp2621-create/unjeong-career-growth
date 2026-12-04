@@ -1,0 +1,296 @@
+[
+  {
+    "category": "still-active",
+    "board": "아직 현역이다",
+    "id": "staying-in-school",
+    "title": "학교를 떠나기 전에 나눈 약속",
+    "published": "2026-12-04"
+  },
+  {
+    "category": "about-1",
+    "board": "원장 인사말",
+    "id": "intro",
+    "title": "원장 인사말 안내",
+    "published": ""
+  },
+  {
+    "category": "about-2",
+    "board": "설립 목적",
+    "id": "intro",
+    "title": "설립 목적 안내",
+    "published": ""
+  },
+  {
+    "category": "about-3",
+    "board": "원장 프로필",
+    "id": "intro",
+    "title": "원장 프로필 안내",
+    "published": ""
+  },
+  {
+    "category": "about-4",
+    "board": "연구원 연혁",
+    "id": "intro",
+    "title": "연구원 연혁 안내",
+    "published": ""
+  },
+  {
+    "category": "about-5",
+    "board": "교육 철학",
+    "id": "post-0069857934ef81",
+    "title": "작은 씨앗에 담긴 무한한 가능성",
+    "published": ""
+  },
+  {
+    "category": "about-6",
+    "board": "시설 안내",
+    "id": "post-67782f73252778",
+    "title": "발도르프교육과 특별교육을 위한 자료준비실",
+    "published": ""
+  },
+  {
+    "category": "about-7",
+    "board": "오시는 길",
+    "id": "intro",
+    "title": "오시는 길 안내",
+    "published": ""
+  },
+  {
+    "category": "counseling-1",
+    "board": "심리상담 안내",
+    "id": "intro",
+    "title": "심리상담 안내 안내",
+    "published": ""
+  },
+  {
+    "category": "counseling-2",
+    "board": "아동 심리상담",
+    "id": "intro",
+    "title": "아동 심리상담 안내",
+    "published": ""
+  },
+  {
+    "category": "counseling-3",
+    "board": "청소년 심리상담",
+    "id": "post-31adebb714fa3a",
+    "title": "청소년의 실수보다 성장 가능성을 바라봅니다",
+    "published": ""
+  },
+  {
+    "category": "counseling-4",
+    "board": "청년 심리상담",
+    "id": "intro",
+    "title": "청년 심리상담 안내",
+    "published": ""
+  },
+  {
+    "category": "counseling-5",
+    "board": "성인 심리상담",
+    "id": "post-8cc11e9d9bc88c",
+    "title": "나의 열등감은?",
+    "published": ""
+  },
+  {
+    "category": "counseling-6",
+    "board": "부부·가족 상담",
+    "id": "intro",
+    "title": "부부·가족 상담 안내",
+    "published": ""
+  },
+  {
+    "category": "counseling-7",
+    "board": "심리검사",
+    "id": "intro",
+    "title": "심리검사 안내",
+    "published": ""
+  },
+  {
+    "category": "counseling-8",
+    "board": "상담 절차",
+    "id": "intro",
+    "title": "상담 절차 안내",
+    "published": ""
+  },
+  {
+    "category": "career-1",
+    "board": "진로코칭 안내",
+    "id": "intro",
+    "title": "진로코칭 안내 안내",
+    "published": ""
+  },
+  {
+    "category": "career-2",
+    "board": "진로탐색",
+    "id": "post-005d3be8087181",
+    "title": "나의 희망 나무",
+    "published": ""
+  },
+  {
+    "category": "career-3",
+    "board": "진로설계",
+    "id": "intro",
+    "title": "진로설계 안내",
+    "published": ""
+  },
+  {
+    "category": "career-4",
+    "board": "진로상담 및 코칭",
+    "id": "intro",
+    "title": "진로상담 및 코칭 안내",
+    "published": ""
+  },
+  {
+    "category": "career-5",
+    "board": "학습코칭",
+    "id": "intro",
+    "title": "학습코칭 안내",
+    "published": ""
+  },
+  {
+    "category": "career-6",
+    "board": "청소년 멘토링",
+    "id": "post-c7a92144ba5c26",
+    "title": "고등학생의 진로 발견과 직업체험",
+    "published": ""
+  },
+  {
+    "category": "programs-1",
+    "board": "멘토교육",
+    "id": "intro",
+    "title": "멘토교육 안내",
+    "published": ""
+  },
+  {
+    "category": "programs-2",
+    "board": "부모교육",
+    "id": "parent-education-20240203",
+    "title": "초등맘 멘토교실 · 12주 부모교육",
+    "published": ""
+  },
+  {
+    "category": "programs-3",
+    "board": "강사연수",
+    "id": "intro",
+    "title": "강사연수 안내",
+    "published": ""
+  },
+  {
+    "category": "programs-4",
+    "board": "발도르프교육",
+    "id": "post-017c82ffca6e2b",
+    "title": "발도르프교육을 위한 교구와 수공예 재료",
+    "published": ""
+  },
+  {
+    "category": "programs-5",
+    "board": "하브루타 독서교육",
+    "id": "intro",
+    "title": "하브루타 독서교육 안내",
+    "published": ""
+  },
+  {
+    "category": "programs-6",
+    "board": "교사 수업 컨설팅",
+    "id": "intro",
+    "title": "교사 수업 컨설팅 안내",
+    "published": ""
+  },
+  {
+    "category": "programs-7",
+    "board": "기관·단체 교육",
+    "id": "intro",
+    "title": "기관·단체 교육 안내",
+    "published": ""
+  },
+  {
+    "category": "stories-1",
+    "board": "공지사항",
+    "id": "intro",
+    "title": "공지사항 안내",
+    "published": ""
+  },
+  {
+    "category": "stories-2",
+    "board": "강의 활동",
+    "id": "parent-education-20240203",
+    "title": "2024년 2월 3일 · 사춘기를 앞둔 자녀의 마음 알기",
+    "published": ""
+  },
+  {
+    "category": "stories-3",
+    "board": "교육 프로그램",
+    "id": "post-cd48fd86220316",
+    "title": "희망 나무 만들기 활동",
+    "published": ""
+  },
+  {
+    "category": "stories-4",
+    "board": "활동 갤러리",
+    "id": "post-80390493ae135e",
+    "title": "청소년 희망 나무 작품 및 교육 현장",
+    "published": ""
+  },
+  {
+    "category": "stories-5",
+    "board": "언론보도",
+    "id": "intro",
+    "title": "언론보도 안내",
+    "published": ""
+  },
+  {
+    "category": "stories-6",
+    "board": "교육 후기",
+    "id": "post-f596830068cd64",
+    "title": "봉일천고 학생들의 직업체험 참여 소감",
+    "published": ""
+  },
+  {
+    "category": "stories-7",
+    "board": "원장 저서",
+    "id": "intro",
+    "title": "원장 저서 안내",
+    "published": ""
+  },
+  {
+    "category": "contact-1",
+    "board": "상담 신청",
+    "id": "intro",
+    "title": "상담 신청 안내",
+    "published": ""
+  },
+  {
+    "category": "contact-2",
+    "board": "교육 신청",
+    "id": "intro",
+    "title": "교육 신청 안내",
+    "published": ""
+  },
+  {
+    "category": "contact-3",
+    "board": "기관 출강 문의",
+    "id": "intro",
+    "title": "기관 출강 문의 안내",
+    "published": ""
+  },
+  {
+    "category": "contact-4",
+    "board": "자주 묻는 질문",
+    "id": "intro",
+    "title": "자주 묻는 질문 안내",
+    "published": ""
+  },
+  {
+    "category": "contact-5",
+    "board": "온라인 문의",
+    "id": "intro",
+    "title": "온라인 문의 안내",
+    "published": ""
+  },
+  {
+    "category": "contact-6",
+    "board": "전화 및 이메일 안내",
+    "id": "intro",
+    "title": "전화 및 이메일 안내 안내",
+    "published": ""
+  }
+]

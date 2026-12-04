@@ -1,0 +1,12 @@
+{
+  "name": "ujcc2017-board",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-04",
+  "workers_dev": true,
+  "preview_urls": false,
+  "vars": { "BOARD_ORIGINS": "https://ujcc2017.com,https://www.ujcc2017.com" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "ujcc2017-board", "database_id": "REPLACE_WITH_NEW_DATABASE_ID" }
+  ],
+  "triggers": { "crons": ["17 3 * * *"] }
+}
