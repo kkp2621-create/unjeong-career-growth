@@ -1,5 +1,14 @@
 [
   {
+    "category": "programs-2",
+    "board": "부모교육",
+    "id": "parenting-and-discipline",
+    "title": "양육과 훈육의 균형, 자녀의 인성교육은 가정에서 시작된다",
+    "url": "post-programs-2-parenting-and-discipline.html",
+    "published": "",
+    "order": 19
+  },
+  {
     "category": "still-active",
     "board": "아직 현역이다",
     "id": "toronto-niagara",
@@ -25,15 +34,6 @@
     "url": "post-about-5-remembering-exams-and-learning.html",
     "published": "",
     "order": 9
-  },
-  {
-    "category": "programs-2",
-    "board": "부모교육",
-    "id": "yeeun-kindergarten-transition-talk",
-    "title": "예은유치원에서 나눈 유·초 이음교육 이야기",
-    "url": "post-programs-2-yeeun-kindergarten-transition-talk.html",
-    "published": "",
-    "order": 3
   },
   {
     "category": "stories-2",
